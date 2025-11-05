@@ -1,0 +1,101 @@
+:root{
+    --primary-color: #ff4655;
+    --secundary-color: #0f1923;
+
+}
+
+body{
+    height: 100vh;
+    background-color: var(--secundary-color);
+    display: flex;
+    flex-direction: column;
+    font-family: Oswald,  sans-serif;
+    border: 3px solid var(--secundary-color);
+}
+
+header{
+    background-color: var(--primary-color);
+    width: 100vw;
+    height: 8vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    
+}
+
+nav{
+    display: flex;
+    font-weight: bold;
+    gap: 3vw;
+    margin-right: 30vw;
+}
+.logos{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+h6{
+    color: white;
+}
+h1{
+    color: white;
+}
+
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.esquerda{
+    margin-left: 3vw;
+    font-size: 25px;
+}
+
+.esquerda img{
+    margin-top: 7vh;
+    margin-bottom: 2vh;
+    height: 170px;
+    width: 470px;
+}
+
+.esquerda h6{
+    font-size: 20px;
+    margin-top: 2vh;
+}
+
+.direita{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: 500px;
+    margin-right: 3vw;
+    margin-top: 250px;
+}
+
+.direita .bo{
+    margin-right: 14vw;
+    margin-left: 12vw;
+}
+
+.image{
+    width: auto;
+    height: 1050px;
+}
+.fundo{
+    z-index: -2;
+    position: absolute;
+    transform: translate(-5%, 17%);
+    width: 2101.46px;
+    height: 1251.06px;
+
+}
+
+footer{
+    margin-left: 3vw;
+    margin-top: 20vh;
+}
